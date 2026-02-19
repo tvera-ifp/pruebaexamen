@@ -1,0 +1,128 @@
+body {
+    background: white;
+    margin: 0;
+}
+
+.menu {
+    height: 8rem;
+    width: 100%;
+    margin: auto;
+    background : darkblue;
+}
+
+.contenido {
+    height: 80rem;
+    width: 70%;
+    margin: auto;
+    background : lightgray;
+}
+
+.pie {
+    height: 10rem;
+    width: 100%;
+    margin: auto;
+    background: yellow;
+}
+
+.destacados {
+    width: 100%;
+    height: 33rem;
+}
+
+        .des1 {
+            width: 45%;
+            height: 95%;
+            margin : 1rem 1rem;
+            border-radius: 5%;
+            background: darkcyan;
+            float : left
+        }
+
+        .des2 {
+            width: 45%;
+            height: 54%;
+            margin: 1rem 1rem;
+            border-radius: 5%;
+            background : darkcyan;
+            float: left;
+        }
+
+        .des3 {
+            width: 22%;
+            height: 35%;
+            margin: 1rem 1rem;
+            border-radius: 5%;
+            background : darkcyan;
+            float: left;
+        }
+
+        .des4 {
+            width: 22%;
+            height: 35%;
+            margin: 1rem 1rem;
+            border-radius: 5%;
+            background : darkcyan;
+            float: left;
+        }
+
+.categorias {
+    width: 100%;
+    height: 15rem;
+    margin-top: 4rem;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkgreen;
+    font-weight: bold;
+    text-align: center;
+}
+
+.titulocat {
+    text-align: center;
+    color: darkgreen;
+    font-weight: bold;
+    font-family: arial;
+    margin: 1rem;
+}
+
+.cat {
+    width:7rem;
+    height: 7rem;
+    float: left;
+    margin: 1.85rem;
+}
+
+.icono {
+    width: 90%;
+    height: 60%;
+    background : darkcyan;
+    margin : auto;
+}
+
+.linea {
+    width: 90%;
+    height: 0.1rem;
+    background: darkcyan;
+    margin: auto;
+}
+
+.masven {
+    text-align: left;
+    margin-left: 3rem;
+}
+
+.masven1 {
+    width: 9rem;
+    height: 9rem;
+    float: left;
+    margin: 0.7rem;
+}
+
+.masv {
+    width: 90%;
+    height: 50%;
+    background: darkcyan;
+    margin: auto;
+    margin-top: 2rem;
+}
